@@ -1,0 +1,128 @@
+{
+  "Malaria": {
+    "category": "dangerous",
+    "specialist": "Infectious Disease Specialist / Internal Medicine",
+    "description": "A mosquito-borne infectious disease caused by Plasmodium parasites.",
+    "symptoms": ["fever", "chills", "headache", "nausea", "vomiting", "muscle pain", "fatigue"],
+    "precautions": ["Use mosquito nets", "Apply insect repellent", "Wear long-sleeved clothing", "Eliminate standing water"],
+    "medications": ["Chloroquine", "Artemisinin-based combination therapies", "Quinine", "Mefloquine"],
+    "homeRemedies": ["Drink plenty of fluids", "Rest adequately", "Ginger tea or tulsi tea", "Eat light nutritious meals"]
+  },
+  "Dengue": {
+    "category": "dangerous",
+    "specialist": "Infectious Disease Specialist / Internal Medicine (Hematologist if severe)",
+    "description": "A mosquito-borne viral infection causing severe flu-like illness.",
+    "symptoms": ["high fever", "severe headache", "pain behind eyes", "muscle and joint pain", "rash", "mild bleeding"],
+    "precautions": ["Use mosquito nets", "Apply insect repellent", "Wear protective clothing", "Keep surroundings clean"],
+    "medications": ["Paracetamol", "IV fluids", "Platelet transfusion if needed"],
+    "homeRemedies": ["Drink coconut water and fluids", "Papaya leaf juice to improve platelets", "Rest", "Eat light, easily digestible food"]
+  },
+  "Typhoid": {
+    "category": "dangerous",
+    "specialist": "Infectious Disease Specialist / Internal Medicine",
+    "description": "A bacterial infection caused by Salmonella typhi, spread through contaminated food and water.",
+    "symptoms": ["prolonged fever", "headache", "nausea", "abdominal pain", "constipation or diarrhea", "loss of appetite"],
+    "precautions": ["Drink clean water", "Eat well-cooked food", "Maintain hygiene", "Get vaccinated"],
+    "medications": ["Antibiotics (Ciprofloxacin, Azithromycin)", "Fluids and electrolytes"],
+    "homeRemedies": ["Drink ORS", "Consume probiotic yogurt", "Eat soft, bland foods", "Avoid oily and spicy foods"]
+  },
+  "Cholera": {
+    "category": "dangerous",
+    "specialist": "Infectious Disease Specialist / Gastroenterologist",
+    "description": "An acute diarrheal illness caused by infection of the intestine with Vibrio cholerae bacteria.",
+    "symptoms": ["profuse watery diarrhea", "vomiting", "leg cramps", "rapid dehydration"],
+    "precautions": ["Drink clean water", "Wash hands frequently", "Eat well-cooked food", "Maintain sanitation"],
+    "medications": ["Oral rehydration solution", "Antibiotics (Doxycycline, Azithromycin)", "Zinc supplements"],
+    "homeRemedies": ["Prepare homemade ORS", "Drink plenty of fluids", "Eat soft, easily digestible foods", "Avoid street food"]
+  },
+  "Tuberculosis": {
+    "category": "dangerous",
+    "specialist": "Pulmonologist (Chest Specialist)",
+    "description": "A bacterial infection that mainly affects the lungs but can spread to other organs.",
+    "symptoms": ["persistent cough", "fever", "night sweats", "weight loss", "fatigue", "chest pain"],
+    "precautions": ["Get BCG vaccination", "Cover mouth when coughing", "Maintain good ventilation", "Complete treatment course"],
+    "medications": ["Isoniazid", "Rifampin", "Ethambutol", "Pyrazinamide"],
+    "homeRemedies": ["Drink warm turmeric milk", "Steam inhalation with eucalyptus", "Eat protein-rich food", "Rest adequately"]
+  },
+  "COVID-19": {
+    "category": "dangerous",
+    "specialist": "Internal Medicine / Pulmonologist",
+    "description": "A contagious respiratory illness caused by SARS-CoV-2 virus.",
+    "symptoms": ["fever", "cough", "shortness of breath", "fatigue", "loss of taste", "loss of smell", "sore throat"],
+    "precautions": ["Wear mask", "Maintain social distancing", "Wash hands frequently", "Get vaccinated"],
+    "medications": ["Supportive care", "Oxygen therapy", "Antivirals if severe", "Hydration"],
+    "homeRemedies": ["Steam inhalation", "Warm saltwater gargle", "Drink ginger, tulsi, and turmeric tea", "Rest and hydrate"]
+  },
+  "Chikungunya": {
+    "category": "milder",
+    "specialist": "Internal Medicine / Rheumatologist (if chronic joint pain)",
+    "description": "A viral disease transmitted to humans by infected mosquitoes.",
+    "symptoms": ["fever", "severe joint pain", "muscle pain", "headache", "rash", "fatigue"],
+    "precautions": ["Use mosquito nets", "Apply insect repellent", "Wear protective clothing", "Eliminate breeding sites"],
+    "medications": ["Paracetamol", "NSAIDs", "Rest", "Hydration"],
+    "homeRemedies": ["Drink fluids like coconut water", "Apply warm compress for joint pain", "Eat nutritious food", "Rest well"]
+  },
+  "Hepatitis A": {
+    "category": "milder",
+    "specialist": "Gastroenterologist / Hepatologist",
+    "description": "A viral liver disease transmitted through contaminated food and water.",
+    "symptoms": ["fever", "fatigue", "loss of appetite", "nausea", "abdominal pain", "jaundice"],
+    "precautions": ["Get vaccinated", "Maintain hygiene", "Drink clean water", "Eat well-cooked food"],
+    "medications": ["Supportive care", "Rest", "Hydration", "Liver function monitoring"],
+    "homeRemedies": ["Drink plenty of fluids", "Eat fresh fruits and vegetables", "Avoid alcohol", "Eat small, frequent meals"]
+  },
+  "Hepatitis B": {
+    "category": "dangerous",
+    "specialist": "Hepatologist / Gastroenterologist",
+    "description": "A serious liver infection caused by the hepatitis B virus.",
+    "symptoms": ["fatigue", "abdominal pain", "jaundice", "dark urine", "joint pain", "loss of appetite"],
+    "precautions": ["Get vaccinated", "Practice safe sex", "Avoid sharing needles", "Use sterile medical equipment"],
+    "medications": ["Antiviral drugs (Tenofovir, Entecavir)", "Interferon injections", "Liver function monitoring"],
+    "homeRemedies": ["Eat light, healthy meals", "Stay hydrated", "Avoid alcohol and fatty foods", "Rest properly"]
+  },
+  "Japanese Encephalitis": {
+    "category": "dangerous",
+    "specialist": "Neurologist / Infectious Disease Specialist",
+    "description": "A viral brain infection spread by mosquitoes, common in rural areas.",
+    "symptoms": ["fever", "headache", "vomiting", "confusion", "seizures", "paralysis"],
+    "precautions": ["Get vaccinated", "Use mosquito nets", "Apply insect repellent", "Control mosquito breeding"],
+    "medications": ["Supportive care", "Hospitalization", "Seizure control", "Respiratory support"],
+    "homeRemedies": ["Rest in a cool, quiet environment", "Hydrate frequently", "Avoid exposure to mosquitoes"]
+  },
+  "Viral Fever": {
+    "category": "milder",
+    "specialist": "General Physician",
+    "description": "A mild, self-limiting viral infection causing fever and body aches.",
+    "symptoms": ["fever", "headache", "body ache", "fatigue", "chills"],
+    "precautions": ["Rest", "Maintain hygiene", "Drink plenty of fluids", "Avoid contact with others while sick"],
+    "medications": ["Paracetamol", "Rest", "Hydration", "Supportive care"],
+    "homeRemedies": ["Drink warm water with honey and ginger", "Rest adequately", "Consume light meals", "Use lukewarm sponging to reduce fever"]
+  },
+  "Common Cold": {
+    "category": "milder",
+    "specialist": "General Physician",
+    "description": "A viral respiratory infection caused by rhinoviruses, leading to congestion and sneezing.",
+    "symptoms": ["runny nose", "sneezing", "sore throat", "cough", "mild fever", "fatigue"],
+    "precautions": ["Wash hands frequently", "Avoid touching face", "Use tissues while sneezing", "Stay hydrated"],
+    "medications": ["Rest", "Warm fluids", "Decongestants", "Pain relievers if needed"],
+    "homeRemedies": ["Drink warm water with honey", "Steam inhalation", "Gargle with salt water", "Eat vitamin C-rich foods"]
+  },
+  "Cough": {
+    "category": "milder",
+    "specialist": "General Physician (Pulmonologist if persistent)",
+    "description": "A symptom rather than a disease, often caused by viral infections or irritants.",
+    "symptoms": ["dry cough", "wet cough", "sore throat", "mild fever", "difficulty breathing (if severe)"],
+    "precautions": ["Avoid smoking", "Stay hydrated", "Use humidifier", "Seek medical attention if persistent"],
+    "medications": ["Cough syrup", "Lozenges", "Steam inhalation", "Supportive care"],
+    "homeRemedies": ["Drink warm water with honey and lemon", "Steam inhalation", "Ginger tea", "Use tulsi leaves for decoction"]
+  },
+  "Cancer": {
+    "category": "dangerous",
+    "specialist": "Oncologist",
+    "description": "A group of diseases characterized by uncontrolled growth and spread of abnormal cells in the body.",
+    "symptoms": ["unexplained weight loss", "persistent fatigue", "lumps or swelling", "persistent pain", "unusual bleeding", "chronic cough", "changes in skin or moles"],
+    "precautions": ["Avoid smoking and alcohol", "Maintain healthy diet", "Regular screening tests", "Exercise regularly", "Get vaccinated (HPV, Hepatitis B)"],
+    "medications": ["Chemotherapy", "Radiation therapy", "Surgery", "Immunotherapy", "Targeted drug therapy"],
+    "homeRemedies": ["Eat antioxidant-rich foods", "Practice yoga and meditation for stress relief", "Maintain balanced diet", "Adequate sleep and rest"]
+  }
+}

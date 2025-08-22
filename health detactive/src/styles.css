@@ -1,0 +1,88 @@
+.search-container{
+  display:flex;
+  gap:10px;
+  margin-bottom:12px;
+}
+
+.search-container input{
+  flex:1;
+  padding:14px 16px;
+  border-radius:16px;
+  border:none;
+  background:#10132a;
+  color:#e0e8ff;
+  outline:none;
+  box-shadow:0 0 12px rgba(0,255,247,0.3);
+  font-size:16px;
+}
+
+.sidebar-toggle{
+  padding:14px 16px;
+  border:none;
+  border-radius:16px;
+  background:#00fff7;
+  color:#000;
+  cursor:pointer;
+  box-shadow:0 0 12px #00fff7;
+  transition:all 0.3s ease;
+}
+
+.sidebar-toggle:hover{
+  background:#00ffd2;
+  box-shadow:0 0 20px #00fff7;
+}
+
+.search-btn{
+  margin-bottom:24px;
+  padding:12px 24px;
+  border:none;
+  border-radius:16px;
+  background:linear-gradient(90deg,#00fff7,#ff4d6d);
+  color:#000;
+  font-weight:bold;
+  cursor:pointer;
+  box-shadow:0 0 16px rgba(0,255,247,0.4);
+  transition:all 0.3s ease;
+}
+
+.search-btn:hover{
+  transform:scale(1.05);
+  box-shadow:0 0 24px rgba(0,255,247,0.7);
+}
+
+/* Sidebar styles (dropdown below search) */
+.sidebar{
+  background:#12172e;
+  padding:16px;
+  border-radius:12px;
+  margin-top:8px;
+  box-shadow:0 0 16px rgba(0,255,247,0.4);
+}
+
+.sidebar h2{
+  color:#00fff7;
+  font-family:'Orbitron',sans-serif;
+  text-align:center;
+}
+
+.symptom-list{
+  display:flex;
+  flex-wrap:wrap;
+  gap:6px;
+  margin-top:12px;
+}
+
+.symptom-list button{
+  padding:6px 12px;
+  border:none;
+  border-radius:12px;
+  background:#232a4a;
+  color:#7f8fa6;
+  cursor:pointer;
+  transition:all 0.3s ease;
+}
+
+.symptom-list button:hover{
+  background:#00fff7;
+  color:#000;
+}
